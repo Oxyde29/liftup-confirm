@@ -1,0 +1,101 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Email confirmé — LiftUp</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Patrick+Hand&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #fafaf7;
+      --fg: #14110d;
+      --fg-2: #6c645a;
+      --fg-3: #aea69b;
+      --line: #e6e1d8;
+      --accent: #ff1a4a;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body {
+      height: 100%;
+      background: var(--bg);
+      color: var(--fg);
+      font-family: system-ui, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    body {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .card {
+      max-width: 380px;
+      width: 100%;
+      text-align: center;
+    }
+    .logo {
+      font-family: "Patrick Hand", cursive;
+      font-size: 34px;
+      color: var(--fg);
+      margin-bottom: 40px;
+      letter-spacing: 0.5px;
+    }
+    .check {
+      width: 56px;
+      height: 56px;
+      border-radius: 999px;
+      border: 1.5px solid var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 28px;
+    }
+    .check svg { width: 26px; height: 26px; stroke: var(--accent); }
+    h1 {
+      font-family: "Newsreader", Georgia, serif;
+      font-weight: 500;
+      font-size: 26px;
+      line-height: 1.3;
+      margin-bottom: 14px;
+    }
+    p {
+      font-family: "Newsreader", Georgia, serif;
+      font-size: 16px;
+      line-height: 1.55;
+      color: var(--fg-2);
+      margin-bottom: 8px;
+    }
+    .hint {
+      margin-top: 32px;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 12px;
+      letter-spacing: 0.3px;
+      color: var(--fg-3);
+      text-transform: uppercase;
+    }
+    .divider {
+      width: 28px;
+      height: 1px;
+      background: var(--line);
+      margin: 28px auto;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="logo">liftUp</div>
+    <div class="check">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M20 6 9 17l-5-5"/>
+      </svg>
+    </div>
+    <h1>Ton email est confirmé</h1>
+    <p>Ton compte est prêt.</p>
+    <p>Retourne dans l'application LiftUp et connecte-toi pour continuer.</p>
+    <div class="divider"></div>
+    <div class="hint">Tu peux fermer cette page</div>
+  </div>
+</body>
+</html>
